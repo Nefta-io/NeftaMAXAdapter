@@ -13,7 +13,7 @@ let package = Package(
         )
     ],
     dependencies: [
-            url: "https://github.com/Nefta-io/NeftaSDK-iOS/releases/download/REL_4.7.4/NeftaSDK.xcframework-4.7.4.zip",
+        .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", "12.0.0"..<"14.0.0")
     ],
     targets: [
         .target(
