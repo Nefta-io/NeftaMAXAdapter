@@ -23,8 +23,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "NeftaSDK",
-            url: "https://github.com/Nefta-io/NeftaSDK-iOS/releases/download/REL_4.7.4/NeftaSDK.xcframework-4.7.4.zip",
-            checksum: "6c67be98735bbf2933466766025b814772cfbdea397ccfd92f994954d65e4e46"
+            url: "https://github.com/Nefta-io/NeftaSDK-iOS/releases/download/REL_4.7.5/NeftaSDK.xcframework-4.7.5.zip",
+            checksum: "286a4426769fba8bac29d43a734b5fb895a8f9005fe554e65300eafe707456d9"
         )
     ]
 )
